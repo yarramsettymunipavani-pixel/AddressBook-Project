@@ -39,4 +39,4 @@ How to Run
 
 Author
 
-Muni Pavani Yarramsetty
+MuniPavani Yarramsetty
